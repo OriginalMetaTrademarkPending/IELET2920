@@ -1,0 +1,43 @@
+top, topMid, botMid, bot
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET)
+boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0
+ SPIWP:0xee
+clk_drv:0x00
+q_drv:0x00
+d_drv:0x00
+cs0_drv:0x00
+hd_drv:0x00
+wp_drv:0x00
+mode:DIO
+ clock div:1
+load:0x3fff0030
+len:4888
+load:0x40078000
+len:16516
+load:0x40080400
+len:4
+load:0x40080404
+len:3476
+entry 0x400805b4
+3063
+3065
+3067
+3062
+3061
+3059
+3063
+3063
+3065
+3063
+3068
+3068
+3067
+3068
+3066
+3060
+3063
+3068
+3069

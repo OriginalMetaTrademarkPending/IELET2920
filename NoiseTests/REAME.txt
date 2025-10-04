@@ -1,0 +1,3 @@
+"main" and "lex" the two big rounds of noise tests, the only difference is that the tests in "lex" are longer
+
+the "allProcessedFrom*" folders contain the results of python_scripts/allVariancesCrawler.py applied to the respective folder.

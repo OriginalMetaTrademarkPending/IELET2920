@@ -1,0 +1,8 @@
+    0.9976
+    0.9129
+    0.3747
+    0.9981
+
+   17.5758 total muscle mass
+
+  276.8948 sum of squares

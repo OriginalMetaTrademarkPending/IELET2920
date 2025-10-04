@@ -1,0 +1,1 @@
+spice simulation of one channel of the circuit, without the added voltage divider
